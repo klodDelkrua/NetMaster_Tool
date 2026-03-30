@@ -7,4 +7,8 @@ include_directories(include)
 
 file(GLOB SOURCES "src/*.cpp")
 
-add_executable(NetMaster_Tool ${SOURCES})
+add_executable(NetMaster_Tool ${SOURCES}
+        include/IPTool.h
+        src/IPTool.cpp
+        src/SocketEngine.cpp
+        include/SocketEngine.h)
